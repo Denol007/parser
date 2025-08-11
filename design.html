@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Leader Latvia - Дизайн магазина</title>
+    <!-- Подключение Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Подключение шрифта Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Применение шрифта Inter ко всему сайту */
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Стили для фона секции с фильтром */
+        .hero-section {
+            background-image: url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=2070&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="bg-gray-100">
+
+    <!-- Шапка сайта -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <a href="#" id="logo-link" class="text-2xl font-bold text-gray-800">CAR LEADER<span class="text-blue-600"> LATVIA</span></a>
+                <nav class="hidden md:flex items-center space-x-6">
+                    <a href="#" id="home-link" class="text-gray-600 hover:text-blue-600 transition-colors">Главная</a>
+                    <a href="#catalog" class="text-gray-600 hover:text-blue-600 transition-colors category-link">Каталог</a>
+                    <a href="#" class="text-gray-600 hover:text-blue-600 transition-colors">О нас</a>
+                    <a href="#" class="text-gray-600 hover:text-blue-600 transition-colors">Контакты</a>
+                </nav>
+                <div class="flex items-center space-x-4">
+                     <a href="#" class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition-colors">Связаться</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Основной контент -->
+    <div id="main-content">
+        <!-- Главная страница -->
+        <div id="main-page">
+            <main>
+                <!-- Секция с фильтром поиска -->
+                <section class="hero-section py-16 md:py-24 text-white">
+                    <div class="container mx-auto px-4 flex justify-center">
+                        <div class="bg-white/90 backdrop-blur-sm p-8 rounded-xl shadow-2xl w-full max-w-4xl">
+                            <!-- Фильтр по автомобилю -->
+                            <div class="mb-6">
+                                <h2 class="text-2xl font-semibold text-gray-800 mb-4">Поиск по автомобилю</h2>
+                                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-4">
+                                    <select class="w-full p-3 border border-gray-300 rounded-lg text-gray-700 focus:ring-2 focus:ring-blue-500 focus:border-blue-500">
+                                        <option disabled selected>Марка</option>
+                                        <option>BMW</option><option>Mercedes-Benz</option><option>Audi</option><option>Volkswagen</option>
+                                    </select>
+                                    <select class="w-full p-3 border border-gray-300 rounded-lg text-gray-700 focus:ring-2 focus:ring-blue-500 focus:border-blue-500">
+                                        <option disabled selected>Модель</option>
+                                        <option>X5</option><option>E-Class</option><option>A6</option><option>Golf</option>
+                                    </select>
+                                    <select class="w-full p-3 border border-gray-300 rounded-lg text-gray-700 focus:ring-2 focus:ring-blue-500 focus:border-blue-500">
+                                        <option disabled selected>Год выпуска</option>
+                                        <option>2023</option><option>2022</option><option>2021</option><option>2020</option>
+                                    </select>
+                                    <select class="w-full p-3 border border-gray-300 rounded-lg text-gray-700 focus:ring-2 focus:ring-blue-500 focus:border-blue-500">
+                                        <option disabled selected>Категория товара</option>
+                                        <option>Фары</option><option>Тормозные диски</option><option>Фильтры</option><option>Бамперы</option>
+                                    </select>
+                                    <button class="w-full bg-blue-600 text-white p-3 rounded-lg font-semibold hover:bg-blue-700 transition-transform transform hover:scale-105">Найти</button>
+                                </div>
+                            </div>
+                            <div class="border-t border-gray-300 my-6"></div>
+                            <div>
+                                <h2 class="text-2xl font-semibold text-gray-800 mb-4">Поиск по коду или названию</h2>
+                                <div class="flex flex-col md:flex-row gap-4">
+                                    <input type="text" placeholder="Введите код детали или название" class="flex-grow p-3 border border-gray-300 rounded-lg text-gray-700 focus:ring-2 focus:ring-blue-500 focus:border-blue-500">
+                                    <button class="bg-gray-700 text-white p-3 rounded-lg font-semibold hover:bg-gray-800 transition-colors px-8">Поиск</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Секция каталога -->
+                <section id="catalog" class="py-16">
+                    <div class="container mx-auto px-4">
+                        <h2 class="text-3xl font-bold text-center text-gray-800 mb-10">Каталог запчастей</h2>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                            <!-- Карточки категорий -->
+                            <div class="bg-white border border-gray-200 rounded-lg shadow-sm hover:shadow-lg transition-shadow duration-300 p-4 text-center"><img src="https://images.unsplash.com/photo-1577555949824-2d641a020484?q=80&w=2070&auto=format&fit=crop" alt="Фары" class="w-full h-40 object-cover rounded-md mb-4 mx-auto" onerror="this.onerror=null;this.src='https://placehold.co/300x200/e2e8f0/334155?text=Image+Error';"><h3 class="text-lg font-semibold text-gray-800 mb-2">Фары и оптика</h3><a href="#" class="text-blue-600 font-medium hover:underline category-link">Подробнее &rarr;</a></div>
+                            <div class="bg-white border border-gray-200 rounded-lg shadow-sm hover:shadow-lg transition-shadow duration-300 p-4 text-center"><img src="https://images.unsplash.com/photo-1620827254335-d41a858d8334?q=80&w=1974&auto=format&fit=crop" alt="Тормозная система" class="w-full h-40 object-cover rounded-md mb-4 mx-auto" onerror="this.onerror=null;this.src='https://placehold.co/300x200/e2e8f0/334155?text=Image+Error';"><h3 class="text-lg font-semibold text-gray-800 mb-2">Тормозная система</h3><a href="#" class="text-blue-600 font-medium hover:underline category-link">Подробнее &rarr;</a></div>
+                            <div class="bg-white border border-gray-200 rounded-lg shadow-sm hover:shadow-lg transition-shadow duration-300 p-4 text-center"><img src="https://images.unsplash.com/photo-1599493356244-a7b78a8d1672?q=80&w=2070&auto=format&fit=crop" alt="Детали двигателя" class="w-full h-40 object-cover rounded-md mb-4 mx-auto" onerror="this.onerror=null;this.src='https://placehold.co/300x200/e2e8f0/334155?text=Image+Error';"><h3 class="text-lg font-semibold text-gray-800 mb-2">Детали двигателя</h3><a href="#" class="text-blue-600 font-medium hover:underline category-link">Подробнее &rarr;</a></div>
+                            <div class="bg-white border border-gray-200 rounded-lg shadow-sm hover:shadow-lg transition-shadow duration-300 p-4 text-center"><img src="https://images.unsplash.com/photo-1615906655577-960328815152?q=80&w=1932&auto=format&fit=crop" alt="Кузовные детали" class="w-full h-40 object-cover rounded-md mb-4 mx-auto" onerror="this.onerror=null;this.src='https://placehold.co/300x200/e2e8f0/334155?text=Image+Error';"><h3 class="text-lg font-semibold text-gray-800 mb-2">Кузовные детали</h3><a href="#" class="text-blue-600 font-medium hover:underline category-link">Подробнее &rarr;</a></div>
+                            <div class="bg-white border border-gray-200 rounded-lg shadow-sm hover:shadow-lg transition-shadow duration-300 p-4 text-center"><img src="https://images.unsplash.com/photo-1631572687939-6793836385a5?q=80&w=1974&auto=format&fit=crop" alt="Подвеска" class="w-full h-40 object-cover rounded-md mb-4 mx-auto" onerror="this.onerror=null;this.src='https://placehold.co/300x200/e2e8f0/334155?text=Image+Error';"><h3 class="text-lg font-semibold text-gray-800 mb-2">Подвеска и рулевое</h3><a href="#" class="text-blue-600 font-medium hover:underline category-link">Подробнее &rarr;</a></div>
+                            <div class="bg-white border border-gray-200 rounded-lg shadow-sm hover:shadow-lg transition-shadow duration-300 p-4 text-center"><img src="https://images.unsplash.com/photo-1623302243220-517c413008a2?q=80&w=1962&auto=format&fit=crop" alt="Фильтры" class="w-full h-40 object-cover rounded-md mb-4 mx-auto" onerror="this.onerror=null;this.src='https://placehold.co/300x200/e2e8f0/334155?text=Image+Error';"><h3 class="text-lg font-semibold text-gray-800 mb-2">Фильтры</h3><a href="#" class="text-blue-600 font-medium hover:underline category-link">Подробнее &rarr;</a></div>
+                            <div class="bg-white border border-gray-200 rounded-lg shadow-sm hover:shadow-lg transition-shadow duration-300 p-4 text-center"><img src="https://images.unsplash.com/photo-1614130045738-036195d36b74?q=80&w=2070&auto=format&fit=crop" alt="Электрика" class="w-full h-40 object-cover rounded-md mb-4 mx-auto" onerror="this.onerror=null;this.src='https://placehold.co/300x200/e2e8f0/334155?text=Image+Error';"><h3 class="text-lg font-semibold text-gray-800 mb-2">Автоэлектрика</h3><a href="#" class="text-blue-600 font-medium hover:underline category-link">Подробнее &rarr;</a></div>
+                            <div class="bg-white border border-gray-200 rounded-lg shadow-sm hover:shadow-lg transition-shadow duration-300 p-4 text-center"><img src="https://images.unsplash.com/photo-1606578733346-6a3cde916e45?q=80&w=1974&auto=format&fit=crop" alt="Масла и жидкости" class="w-full h-40 object-cover rounded-md mb-4 mx-auto" onerror="this.onerror=null;this.src='https://placehold.co/300x200/e2e8f0/334155?text=Image+Error';"><h3 class="text-lg font-semibold text-gray-800 mb-2">Масла и жидкости</h3><a href="#" class="text-blue-600 font-medium hover:underline category-link">Подробнее &rarr;</a></div>
+                        </div>
+                    </div>
+                </section>
+            </main>
+        </div>
+
+        <!-- Страница каталога товаров -->
+        <div id="product-page" class="hidden">
+            <div class="container mx-auto px-4 py-8">
+                <!-- Навигационная цепочка -->
+                <nav class="text-sm text-gray-500 mb-6" aria-label="Breadcrumb">
+                    <ol class="list-none p-0 inline-flex">
+                        <li class="flex items-center">
+                            <a href="#" id="back-to-main" class="text-gray-600 hover:text-blue-600">Главная</a>
+                            <svg class="fill-current w-3 h-3 mx-3" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><path d="M285.476 272.971L91.132 467.314c-9.373 9.373-24.569 9.373-33.941 0l-22.667-22.667c-9.357-9.357-9.375-24.522-.04-33.901L188.505 256 34.484 101.255c-9.335-9.379-9.317-24.544.04-33.901l22.667-22.667c9.373-9.373 24.569-9.373 33.941 0L285.475 239.03c9.373 9.372 9.373 24.568.001 33.941z"/></svg>
+                        </li>
+                        <li class="flex items-center">
+                            <span class="text-gray-800 font-semibold">Фары и оптика</span>
+                        </li>
+                    </ol>
+                </nav>
+
+                <div class="flex flex-col md:flex-row gap-8">
+                    <!-- Боковая панель с фильтрами -->
+                    <aside class="w-full md:w-1/4 lg:w-1/5">
+                        <div class="bg-white p-4 rounded-lg shadow-sm sticky top-24">
+                            <h3 class="font-bold text-lg mb-4 border-b pb-2">Фильтры</h3>
+                            <!-- Фильтр по бренду -->
+                            <div class="mb-6">
+                                <h4 class="font-semibold mb-3">Бренд</h4>
+                                <div class="space-y-2">
+                                    <div><label class="flex items-center"><input type="checkbox" class="form-checkbox h-4 w-4 text-blue-600 rounded"> <span class="ml-2 text-gray-700">Bosch</span></label></div>
+                                    <div><label class="flex items-center"><input type="checkbox" class="form-checkbox h-4 w-4 text-blue-600 rounded"> <span class="ml-2 text-gray-700">Hella</span></label></div>
+                                    <div><label class="flex items-center"><input type="checkbox" class="form-checkbox h-4 w-4 text-blue-600 rounded"> <span class="ml-2 text-gray-700">Valeo</span></label></div>
+                                </div>
+                            </div>
+                             <!-- Фильтр по цене -->
+                            <div>
+                                <h4 class="font-semibold mb-3">Цена</h4>
+                                <input type="range" min="0" max="1000" class="w-full">
+                                <div class="flex justify-between text-sm text-gray-600 mt-1"><span>0€</span><span>1000€</span></div>
+                            </div>
+                        </div>
+                    </aside>
+
+                    <!-- Сетка товаров -->
+                    <main class="w-full md:w-3/4 lg:w-4/5">
+                        <div class="flex justify-between items-center mb-6">
+                            <h1 class="text-3xl font-bold text-gray-800">Фары и оптика</h1>
+                            <select class="border border-gray-300 rounded-lg p-2 text-sm">
+                                <option>Сортировка: по умолчанию</option>
+                                <option>Сортировка: по цене (сначала дешевые)</option>
+                                <option>Сортировка: по цене (сначала дорогие)</option>
+                            </select>
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                            <!-- Карточка товара 1 -->
+                            <div class="bg-white border border-gray-200 rounded-lg shadow-sm overflow-hidden group transition-shadow hover:shadow-xl"><img src="https://images.unsplash.com/photo-1628742593394-5f4a4f3b8e63?q=80&w=2070&auto=format&fit=crop" alt="Фара LED" class="w-full h-48 object-cover"><div class="p-4"><h4 class="font-semibold text-lg text-gray-800 truncate mb-1">Светодиодная фара Bosch</h4><p class="text-gray-500 text-sm mb-3">Артикул: B-12345</p><div class="flex justify-between items-center"><span class="font-bold text-xl text-gray-900">150.00€</span><a href="#" class="bg-blue-600 text-white px-4 py-2 rounded-lg text-sm font-semibold hover:bg-blue-700 transition-colors">В корзину</a></div></div></div>
+                            <!-- Карточка товара 2 -->
+                            <div class="bg-white border border-gray-200 rounded-lg shadow-sm overflow-hidden group transition-shadow hover:shadow-xl"><img src="https://images.unsplash.com/photo-1628742593103-e1a5f7886c35?q=80&w=2070&auto=format&fit=crop" alt="Фара Xenon" class="w-full h-48 object-cover"><div class="p-4"><h4 class="font-semibold text-lg text-gray-800 truncate mb-1">Ксеноновая фара Hella</h4><p class="text-gray-500 text-sm mb-3">Артикул: H-67890</p><div class="flex justify-between items-center"><span class="font-bold text-xl text-gray-900">220.50€</span><a href="#" class="bg-blue-600 text-white px-4 py-2 rounded-lg text-sm font-semibold hover:bg-blue-700 transition-colors">В корзину</a></div></div></div>
+                            <!-- Карточка товара 3 -->
+                            <div class="bg-white border border-gray-200 rounded-lg shadow-sm overflow-hidden group transition-shadow hover:shadow-xl"><img src="https://images.unsplash.com/photo-1609345638822-15a45b593291?q=80&w=2080&auto=format&fit=crop" alt="Задний фонарь" class="w-full h-48 object-cover"><div class="p-4"><h4 class="font-semibold text-lg text-gray-800 truncate mb-1">Задний фонарь Valeo</h4><p class="text-gray-500 text-sm mb-3">Артикул: V-11223</p><div class="flex justify-between items-center"><span class="font-bold text-xl text-gray-900">85.00€</span><a href="#" class="bg-blue-600 text-white px-4 py-2 rounded-lg text-sm font-semibold hover:bg-blue-700 transition-colors">В корзину</a></div></div></div>
+                            <!-- Карточка товара 4 -->
+                            <div class="bg-white border border-gray-200 rounded-lg shadow-sm overflow-hidden group transition-shadow hover:shadow-xl"><img src="https://images.unsplash.com/photo-1549492423-400213a4d723?q=80&w=2070&auto=format&fit=crop" alt="Противотуманная фара" class="w-full h-48 object-cover"><div class="p-4"><h4 class="font-semibold text-lg text-gray-800 truncate mb-1">Противотуманная фара</h4><p class="text-gray-500 text-sm mb-3">Артикул: F-44556</p><div class="flex justify-between items-center"><span class="font-bold text-xl text-gray-900">45.99€</span><a href="#" class="bg-blue-600 text-white px-4 py-2 rounded-lg text-sm font-semibold hover:bg-blue-700 transition-colors">В корзину</a></div></div></div>
+                        </div>
+                    </main>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Подвал сайта -->
+    <footer class="bg-gray-800 text-white">
+        <div class="container mx-auto px-4 py-8"><div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center md:text-left"><div><h3 class="text-xl font-bold mb-2">Car Leader Latvia</h3><p class="text-gray-400">Ваш надежный поставщик автозапчастей.</p></div><div><h3 class="font-semibold mb-2">Быстрые ссылки</h3><ul class="space-y-1"><li><a href="#" class="text-gray-400 hover:text-white">Каталог</a></li><li><a href="#" class="text-gray-400 hover:text-white">Доставка и оплата</a></li><li><a href="#" class="text-gray-400 hover:text-white">Политика возврата</a></li></ul></div><div><h3 class="font-semibold mb-2">Контакты</h3><p class="text-gray-400">Email: info@carleader.lv</p><p class="text-gray-400">Телефон: +1 234 567 890</p></div></div><div class="border-t border-gray-700 mt-8 pt-4 text-center text-gray-500"><p>&copy; 2024 Car Leader Latvia. Все права защищены.</p></div></div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Получаем элементы страниц
+            const mainPage = document.getElementById('main-page');
+            const productPage = document.getElementById('product-page');
+            
+            // Получаем ссылки для навигации
+            const categoryLinks = document.querySelectorAll('.category-link');
+            const backToMainLink = document.getElementById('back-to-main');
+            const homeLinks = [document.getElementById('logo-link'), document.getElementById('home-link')];
+
+            // Функция для показа страницы продуктов
+            const showProductPage = () => {
+                mainPage.classList.add('hidden');
+                productPage.classList.remove('hidden');
+                window.scrollTo(0, 0); // Прокрутка вверх
+            };
+
+            // Функция для показа главной страницы
+            const showMainPage = () => {
+                productPage.classList.add('hidden');
+                mainPage.classList.remove('hidden');
+                window.scrollTo(0, 0); // Прокрутка вверх
+            };
+
+            // Навешиваем обработчики на ссылки категорий
+            categoryLinks.forEach(link => {
+                link.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    // В реальном приложении здесь будет загрузка данных для конкретной категории
+                    showProductPage();
+                });
+            });
+
+            // Навешиваем обработчик на ссылку "Назад"
+            backToMainLink.addEventListener('click', (e) => {
+                e.preventDefault();
+                showMainPage();
+            });
+
+            // Навешиваем обработчики на ссылки "Главная" и логотип
+            homeLinks.forEach(link => {
+                link.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    showMainPage();
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>
